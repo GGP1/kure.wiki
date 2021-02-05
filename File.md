@@ -1,4 +1,4 @@
-## Configuration file
+## File
 
 Helpful configuration file commands: 
 - [`kure config`](https://github.com/GGP1/kure/tree/master/docs/commands/config/config.md)

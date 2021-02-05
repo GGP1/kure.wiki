@@ -16,6 +16,6 @@
 - [Synchronization](Synchronization)
 - [Sessions](Sessions)
 - [Caveats and limitations](Caveats-and-limitations)
-- [Next steps](Next-steps)
+- [Dependencies](Dependencies)
 - [Feedback & contributing](Feedback-&-contributing)
 - [License](License)

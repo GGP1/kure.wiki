@@ -30,7 +30,7 @@ curl -Ls https://api.github.com/repos/GGP1/kure/releases/latest \
 
 ##### Windows
 1. Add kure's binary file to the $PATH environment variable
-2. (Optional, see [configuration](#configuration)) Set the "KURE_CONFIG" environment variable and restart the terminal after it:
+2. (Optional, see [configuration](https://github.com/GGP1/kure/wiki/Configuration)) Set the "KURE_CONFIG" environment variable and restart the terminal after it:
 ```
 setx KURE_CONFIG "absolute_path_to_your_config_file"
 ```

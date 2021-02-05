@@ -30,16 +30,22 @@ For further information about each each command, its flags and examples please v
     rm <name>
 ```
 
+---
+
 ### add
 ```
 add <name> [-c custom] [-l length] [-L levels] [-i include] [-e exclude] [-r repeat]
     phrase <name> [-l length] [-s separator] [-i include] [-e exclude] [-L list]
 ```
 
+---
+
 ### backup
 ```
 backup [http] [port] [path]
 ```
+
+---
 
 ### card
 ```
@@ -50,10 +56,14 @@ card
   rm <name> [-d dir]
 ```
 
+---
+
 ### clear
 ```
 clear [-c clipboard] [-t terminal]
 ```
+
+---
 
 ### config
 ```
@@ -64,20 +74,28 @@ config
     test [-i iterations] [-m memory] [-t threads]
 ```
 
+---
+
 ### copy
 ```
 copy <name> [-t timeout] [-u username]
 ```
+
+---
 
 ### edit 
 ```
 edit <name> [-e editor]
 ```
 
+---
+
 ### export
 ```
 export <manager-name> [-p path]
 ```
+
+---
 
 ### file
 ```
@@ -90,26 +108,36 @@ file
   touch <name> [-o overwrite] [-p path]
 ```
 
+---
+
 ### gen
 ```
 gen [-c copy] [-l length] [-L levels] [-i include] [-e exclude] [-r repeat] [-q qr]
     phrase [-c copy] [-l length] [-s separator] [-i include] [-e exclude] [list] [-q qr]
 ```
 
+---
+
 ### help
 ```
 help
 ```
+
+---
 
 ### import
 ```
 import <manager-name> [-d delete] [-p path]
 ```
 
+---
+
 ### ls
 ```
 ls <name> [-f filter] [-q qr] [-s show]
 ```
+
+---
 
 ### restore
 ```
@@ -118,15 +146,21 @@ restore
   password
 ```
 
+---
+
 ### rm
 ```
 rm <name> [-d dir]
 ```
 
+---
+
 ### session
 ```
 session [-p prefix] [-t timeout]
 ```
+
+---
 
 ### stats 
 ```

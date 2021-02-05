@@ -12,6 +12,7 @@
   - [Two-factor authentication](Two-factor-authentication)
 - [Encryption](Encryption)
 - [Backups](Backups)
+- [Import/Export](Import/Export)
 - [Restoration](Restoration)
 - [Synchronization](Synchronization)
 - [Sessions](Sessions)

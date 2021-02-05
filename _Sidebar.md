@@ -18,3 +18,4 @@
 - [Caveats and limitations](Caveats-and-limitations)
 - [Next steps](Next-steps)
 - [Feedback & contributing](Feedback-&-contributing)
+- [License](License)

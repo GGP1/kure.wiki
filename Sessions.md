@@ -1,6 +1,6 @@
 ## Sessions
 
-The session command is, essentially, a wrapper of the **root** command and all its subcommands, but it doesn't exit after executing them. This makes sessions great for executing multiple commands passing the master password only **once**, as explained in [master password](Authentication), this is completely secure.
+The session command is, essentially, a wrapper of the **root** command and all its subcommands, but it doesn't exit after executing them. This makes sessions great for executing multiple commands passing the master password only **once**, as explained in [Memory security](Memory-security), this is completely secure.
 
 Here's a simplified implementation of [session.go](https://github.com/GGP1/kure/tree/master/cmd/session/session.go):
 

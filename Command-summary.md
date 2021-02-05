@@ -1,11 +1,28 @@
 ## Command summary
 
-- [2FA](#2fa)
-- [2FA](#2fa)
-- [2FA](#2fa)
+For further information about each each command, its flags and examples please visit the [commands folder](https://github.com/GGP1/kure/tree/master/docs/commands).
+
+- [2fa](#2fa)
+- [add](#add)
+- [backup](#backup)
+- [card](#card)
+- [clear](#clear)
+- [config](#config)
+- [copy](#copy)
+- [edit](#edit)
+- [export](#export)
+- [file](#file)
+- [gen](#gen)
+- [help](#help)
+- [import](#import)
+- [ls](#ls)
+- [restore](#restore)
+- [rm](#rm)
+- [session](#session)
+- [stats](#stats)
 
 
-### 2FA
+### 2fa
 
 ```
 2fa <name> [-c copy] [-t timeout]
@@ -13,18 +30,18 @@
     rm <name>
 ```
 
-### Add
+### add
 ```
 add <name> [-c custom] [-l length] [-L levels] [-i include] [-e exclude] [-r repeat]
     phrase <name> [-l length] [-s separator] [-i include] [-e exclude] [-L list]
 ```
 
-### Backup
+### backup
 ```
 backup [http] [port] [path]
 ```
 
-### Card
+### card
 ```
 card
   copy <name> [-c cvc] [-t timeout]
@@ -33,12 +50,12 @@ card
   rm <name> [-d dir]
 ```
 
-### Clear
+### clear
 ```
 clear [-c clipboard] [-t terminal]
 ```
 
-### Config
+### config
 ```
 config
   create [-e editor] [-p path]
@@ -47,22 +64,22 @@ config
     test [-i iterations] [-m memory] [-t threads]
 ```
 
-### Copy
+### copy
 ```
 copy <name> [-t timeout] [-u username]
 ```
 
-### Edit 
+### edit 
 ```
 edit <name> [-e editor]
 ```
 
-### Export
+### export
 ```
 export <manager-name> [-p path]
 ```
 
-### File
+### file
 ```
 file
   add <name> [-i ignore] [-n note] [-p path] [-s semaphore]
@@ -73,45 +90,45 @@ file
   touch <name> [-o overwrite] [-p path]
 ```
 
-### Gen
+### gen
 ```
-gen [-c copy] [-l length] [-f format] [-i include] [-e exclude] [-r repeat] [-q qr]
+gen [-c copy] [-l length] [-L levels] [-i include] [-e exclude] [-r repeat] [-q qr]
     phrase [-c copy] [-l length] [-s separator] [-i include] [-e exclude] [list] [-q qr]
 ```
 
-### Help
+### help
 ```
 help
 ```
 
-### Import
+### import
 ```
 import <manager-name> [-d delete] [-p path]
 ```
 
-### Ls
+### ls
 ```
 ls <name> [-f filter] [-q qr] [-s show]
 ```
 
-### Restore
+### restore
 ```
 restore
   argon2 [-i iterations] [-m memory] [-t threads]
   password
 ```
 
-### Rm
+### rm
 ```
 rm <name> [-d dir]
 ```
 
-### Session
+### session
 ```
 session [-p prefix] [-t timeout]
 ```
 
-### Stats 
+### stats 
 ```
 stats
 ```

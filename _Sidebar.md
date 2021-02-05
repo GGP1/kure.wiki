@@ -1,5 +1,4 @@
 - [Home](Home)
-- [Features](Features)
 - [Installation](Installation)
 - [Configuration](Configuration)
   - [File](File)

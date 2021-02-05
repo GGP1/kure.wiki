@@ -11,6 +11,7 @@
   - [Memory security](memory-security)
   - [Two-factor authentication](Two-factor-authentication)
 - [Encryption](Encryption)
+- [Secret generation](Secret-generation)
 - [Backups](Backups)
 - [Import/Export](Import/Export)
 - [Restoration](Restoration)

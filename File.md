@@ -1,9 +1,34 @@
 ## File
 
-Helpful configuration file commands: 
-- [`kure config`](https://github.com/GGP1/kure/tree/master/docs/commands/config/config.md)
-- [`kure config create`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/create/create.md)
-- [`kure config edit`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/edit/edit.md)
+Paths inside the configuration file **MUST** be **absolute**.
+
+*Formats supported*: JSON, TOML, YAML, HCL, envfile and Java properties. [Samples](https://github.com/GGP1/kure/tree/master/docs/configuration/samples).
+
+Helpful commands: 
+1.  [`kure config`](https://github.com/GGP1/kure/tree/master/docs/commands/config/config.md) -> Read current file
+1.  [`kure config create`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/create/create.md) -> Create a new file
+1.  [`kure config edit`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/edit/edit.md) -> Edit current file
+
+
+***
+
+### Keys
+
+- [Argon2](#argon2)
+  - [Memory](#memory)
+  - [Iterations](#iterations)
+  - [Threads](#threads)
+- [Clipboard](#clipboard)
+  - [Timeout](#timeout)
+- [Database](#database)
+  - [Path](#path)
+- [Editor](#editor)
+- [Keyfile](#keyfile)
+  - [Use](#use)
+  - [Path](#path)
+- [Session](#session)
+  - [Prefix](#prefix)
+  - [Timeout](#timeout)
 
 ### Argon2
 

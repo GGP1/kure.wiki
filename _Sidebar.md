@@ -17,4 +17,4 @@
 - [Sessions](Sessions)
 - [Caveats and limitations](Caveats-and-limitations)
 - [Next steps](Next-steps)
-- [Feedback, contributing & license](Feedback-contributing-&-license)
+- [Feedback & contributing](Feedback-&-contributing)

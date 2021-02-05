@@ -8,6 +8,7 @@
   - [Objects](Objects)
   - [Data organization](Data-organization)
 - [Authentication](Authentication)
+  - [Memory security](memory-security)
   - [Two-factor authentication](Two-factor-authentication)
 - [Encryption](Encryption)
 - [Backups](Backups)

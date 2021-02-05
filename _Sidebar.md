@@ -1,4 +1,4 @@
-- [Kure](Kure)
+- [Home](Home)
 - [Installation](Installation)
 - [Configuration](Configuration)
   - [File](File)

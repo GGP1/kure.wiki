@@ -10,10 +10,11 @@ Any contribution is welcome. We appreciate your time and help. Please follow the
 > Do not hesitate to leave any ideas [here](https://github.com/GGP1/kure/discussions/categories/ideas).
 
 1. **Fork** the repository on Github
-2. **Clone** your fork - `git clone github.com/<your-username>/kure.git`
-3. **Create** your feature branch - `git checkout -b <your-branch>`
-4. Make changes and **run tests** - `make test-race`
-5. **Add** them to staging - `git add .`
-6. **Commit** your changes - `git commit -m '<changes>'`
-7. **Push** to the branch - `git push origin <your-branch>`
-8. Create a **Pull request**
+1. **Clone** your fork - `git clone github.com/<your-username>/kure.git`
+1. **Create** your feature branch - `git checkout -b <your-branch>`
+1. Make changes, update documentation and tests
+1. **Run tests** - `make test-race`
+1. **Add** them to staging - `git add .`
+1. **Commit** your changes - `git commit -m '<changes>'`
+1. **Push** to the branch - `git push origin <your-branch>`
+1. Create a **Pull request**

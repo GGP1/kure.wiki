@@ -142,8 +142,6 @@ ls <name> [-f filter] [-q qr] [-s show]
 ### restore
 ```
 restore
-  argon2 [-i iterations] [-m memory] [-t threads]
-  password
 ```
 
 ---

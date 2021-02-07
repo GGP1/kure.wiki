@@ -14,7 +14,7 @@ The first time a user accesses the database, a 256-bit random key is encrypted a
 
 Kure uses the [Argon2](https://github.com/P-H-C/phc-winner-argon2/blob/master/argon2-specs.pdf) (winner of the Password Hashing Competition in 2015) with the **id** version as the **key derivation function**, it uses a **32 byte salt** along with the master password and three parameters: [*memory*](#memory), [*iterations*](#iterations) and [*threads*](#threads). The final key is **256-bit** long.
 
-When encrypting a record, the salt used by Argon2 is randomly generated and appended to the ciphertext, everytime the record is decrypted, the salt is extracted from the end of the ciphertext and used to derive the key. Meaning that every record is encrypted using a **unique** password (except when using the restore command).
+When encrypting a record, the salt used by Argon2 is randomly generated and appended to the ciphertext, everytime the record is decrypted, the salt is extracted from the end of the ciphertext and used to derive the key. Meaning that every record is encrypted using a **unique** password.
 
 #### Memory
 

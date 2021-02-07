@@ -8,7 +8,6 @@
   - [Objects](Objects)
   - [Data organization](Data-organization)
 - [Authentication](Authentication)
-  - [Registration](Registration)
   - [Memory security](memory-security)
   - [Two-factor authentication](Two-factor-authentication)
 - [Encryption](Encryption)

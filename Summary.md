@@ -127,7 +127,7 @@ help
 
 ### import
 ```
-import <manager-name> [-d delete] [-p path]
+import <manager-name> [-p path] [-r remove]
 ```
 
 ---

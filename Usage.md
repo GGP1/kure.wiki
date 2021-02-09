@@ -23,8 +23,9 @@ Available Commands:
   gen         Generate a random password
   help        Help about any command
   import      Import entries
+  it          Interactive prompt
   ls          List entries
-  restore     Restore the database using a new configuration
+  restore     Restore the database using new credentials
   rm          Remove an entry or a directory
   session     Run a session
   stats       Show database statistics
@@ -32,6 +33,8 @@ Available Commands:
 Flags:
   -h, --help      help for kure
   -v, --version   version for kure
+
+Use "kure [command] --help" for more information about a command.
 ```
 
 ## Demo

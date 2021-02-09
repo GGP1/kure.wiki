@@ -17,6 +17,7 @@
 - [Restoration](Restoration)
 - [Synchronization](Synchronization)
 - [Sessions](Sessions)
+- [Interactive prompt](Interactive-prompt)
 - [Caveats and limitations](Caveats-and-limitations)
 - [Dependencies](Dependencies)
 - [Feedback & contributing](Feedback-&-contributing)

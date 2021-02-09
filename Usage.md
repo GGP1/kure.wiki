@@ -37,7 +37,7 @@ Flags:
 Use "kure [command] --help" for more information about a command.
 ```
 
-## Demo
+### Demo
 
 A quick demonstration of Kure's `add`, `edit` and `ls`commands.
 

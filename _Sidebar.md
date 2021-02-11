@@ -3,7 +3,7 @@
 - [Configuration](Configuration)
   - [File](File)
 - [Usage](Usage)
-  - [Summary](Summary)
+  - [Commands summary](Commands-summary)
 - [Database](Database)
   - [Objects](Objects)
   - [Data organization](Data-organization)

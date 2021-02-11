@@ -1,4 +1,4 @@
-## Summary
+## Commands summary
 
 For further information about each each command, its flags and examples please visit the [commands folder](https://github.com/GGP1/kure/tree/master/docs/commands).
 
@@ -15,6 +15,7 @@ For further information about each each command, its flags and examples please v
 - [gen](#gen)
 - [help](#help)
 - [import](#import)
+- [it](#it)
 - [ls](#ls)
 - [restore](#restore)
 - [rm](#rm)
@@ -128,6 +129,13 @@ help
 ### import
 ```
 import <manager-name> [-e erase] [-p path]
+```
+
+---
+
+### it
+```
+it <commands|flags|name>
 ```
 
 ---

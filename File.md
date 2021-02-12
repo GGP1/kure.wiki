@@ -1,5 +1,3 @@
-## File
-
 By default Kure will read the file at `$HOME/.kure/kure.yaml` or the one specified in the `KURE_CONFIG` environment variable in case it is set. To change the file used, simply change the environment variable.
 
 Paths inside it **MUST** be **absolute**.
@@ -8,8 +6,8 @@ Paths inside it **MUST** be **absolute**.
 
 #### Helpful commands
 1.  [`kure config`](https://github.com/GGP1/kure/tree/master/docs/commands/config/config.md) -> Read current file
-1.  [`kure config create`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/create/create.md) -> Create a new file
-1.  [`kure config edit`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/edit/edit.md) -> Edit current file
+1.  [`kure config create`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/create.md) -> Create a new file
+1.  [`kure config edit`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/edit.md) -> Edit current file
 
 ### Keys
 

@@ -14,7 +14,6 @@
 - [Secret generation](Secret-generation)
 - [Backups](Backups)
 - [Import & Export](Import-&-Export)
-- [Restoration](Restoration)
 - [Synchronization](Synchronization)
 - [Sessions](Sessions)
 - [Interactive prompt](Interactive-prompt)

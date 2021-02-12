@@ -13,7 +13,7 @@
 - [Encryption](Encryption)
 - [Secret generation](Secret-generation)
 - [Backups](Backups)
-- [Import/Export](Import/Export)
+- [Import & Export](Import-&-Export)
 - [Restoration](Restoration)
 - [Synchronization](Synchronization)
 - [Sessions](Sessions)

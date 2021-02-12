@@ -1,6 +1,4 @@
-## Objects
-
-#### Card
+## Card
 
 |  Field        | Value                 
 | -------       | ------                 
@@ -11,7 +9,7 @@
 | Expire date   | x
 | Notes         | x
 
-#### Entry
+## Entry
 
 |  Field    | Value                 
 | -------   | ------                 
@@ -22,7 +20,7 @@
 | Expires   | x
 | Notes     | x
 
-#### File
+## File
 
 |  Field        | Value                 
 | -------       | ------ 
@@ -32,7 +30,7 @@
 | Created at    | x
 | Updated at    | x
 
-#### Time-based One-time Password
+## Time-based One-time Password
 
 |  Field        | Value                 
 | -------       | ------ 

@@ -1,6 +1,4 @@
-## Import/Export
-
-`kure import` reads other managers' CSV files and stores the entries encrypting them with the master password previously passed.
+`kure import` reads other managers' CSV files, encrypts and stores the entries.
 
 `kure export` takes Kure's entries and formats them depending on the manager selected to generate a CSV file.
 

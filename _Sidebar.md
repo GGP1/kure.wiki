@@ -17,7 +17,7 @@
 - [Synchronization](Synchronization)
 - [Sessions](Sessions)
 - [Interactive prompt](Interactive-prompt)
-- [Caveats and limitations](Caveats-and-limitations)
+- [Caveats & limitations](Caveats-&-limitations)
 - [Dependencies](Dependencies)
 - [Feedback & contributing](Feedback-&-contributing)
 - [License](License)

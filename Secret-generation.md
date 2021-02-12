@@ -1,6 +1,8 @@
-## Secret generation
+## Atoll
 
-[Atoll](https://www.github.com/GGP1/atoll) library is used for generating cryptographically secure secrets with a high level of randomness (check the repository documentation for further information).
+The library is used for generating cryptographically secure secrets with a high level of randomness is [Atoll](https://www.github.com/GGP1/atoll).
+
+Here is some important information about how secrets are generated.
 
 ### Password levels
 

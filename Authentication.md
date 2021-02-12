@@ -52,7 +52,7 @@ Key files are a [two-factor authentication](two-factor-authentication) method fo
 ## Flow chart
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/51374959/107719387-e2cf0d80-6cb6-11eb-9c05-f891759f9582.png" />
+  <img src="https://user-images.githubusercontent.com/51374959/107723035-f3838180-6cbe-11eb-8278-9c1831b4816e.png" />
 </div>
 
 ### Useful commands

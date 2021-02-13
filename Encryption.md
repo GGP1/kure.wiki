@@ -10,13 +10,13 @@ AES became effective as a U.S. federal government standard, after approval by th
 
 AES 256-bit cipher uses **14 rounds** (a substitution and permutation network design with a single collection of steps) of operations for performing encryption and decryption processes.
 
-AES entire data block is being processed in an identical way during each round. In AES, a plaintext has to travel through *N* number of rounds before producing the cipher. Again, **each round comprises four different operations**. One operation is permutation and the other three are substitutions. They are SubBytes, ShiftRows, MixColumns, and AddRoundKey.
+AES entire data block is being processed in an identical way during all rounds, each one of them comprises **four different operations**. One operation is permutation and the other three are substitutions. They are SubBytes, ShiftRows, MixColumns, and AddRoundKey.
 
 In AES, all the transformations that are being used in the encryption process will have the inverse transformations that are being used in the decryption process. Each round of the decryption process in AES uses the inverse transformations InvSubBytes(), InvShiftRows() and InvMixColumns().
 
 #### Names aren't encrypted, why?
 
-Although it might be considered as a downside and especially if the objective is to make Kure information as private as possible, there is an explanation.
+Although it might be considered a downside and especially if one of our main objectives is to make your information as private as possible, there is an explanation.
 
 Encrypting record names would force Kure to use the **exact same key** to do it (it would be virtually impossible to get a match otherwise), making the key susceptible to **precomputation attacks**.
 

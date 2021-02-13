@@ -1,14 +1,13 @@
-## Docker 
-```
-docker run -it gastonpalomeque/kure sh
-```
+### Pre-compiled binaries
 
-## Homebrew (Tap)
+Linux, macOS, BSD and Windows pre-compiled binaries can be found [here](https://github.com/GGP1/kure/releases).
+
+### Homebrew (Tap)
 ```
 brew install GGP1/tap/kure
 ```
 
-## Scoop
+### Scoop
 ```
 scoop bucket add GGP1 https://github.com/GGP1/scoop-bucket.git
 scoop install GGP1/kure
@@ -20,11 +19,13 @@ or
 scoop install https://raw.githubusercontent.com/GGP1/scoop-bucket/master/bucket/kure.json
 ```
 
-## Pre-compiled binaries
+### Docker
+> The image doesn't have an X server installed and hence, clipboard utilities are not available. Apart from that, everything works as expected.
+```
+docker run -it gastonpalomeque/kure sh
+```
 
-Linux, macOS, BSD and Windows pre-compiled binaries can be found [here](https://github.com/GGP1/kure/releases).
-
-## Compìle from source
+### Compìle from source
 ```
 git clone https://github.com/GGP1/kure
 cd kure

@@ -13,3 +13,13 @@ AES 256-bit cipher uses **14 rounds** (a substitution and permutation network de
 AES entire data block is being processed in an identical way during each round. In AES, a plaintext has to travel through *N* number of rounds before producing the cipher. Again, **each round comprises four different operations**. One operation is permutation and the other three are substitutions. They are SubBytes, ShiftRows, MixColumns, and AddRoundKey.
 
 In AES, all the transformations that are being used in the encryption process will have the inverse transformations that are being used in the decryption process. Each round of the decryption process in AES uses the inverse transformations InvSubBytes(), InvShiftRows() and InvMixColumns().
+
+#### Names aren't encrypted, why?
+
+Although it might be considered as a downside and especially if the objective is to make Kure information as private as possible, there is an explanation.
+
+Encrypting record names would force Kure to use the **exact same key** to do it (it would be virtually impossible to get a match otherwise), making the key susceptible to **precomputation attacks**.
+
+Moreover, the decryption process would be slower, only for the users, preventing them to spend resources on what really matters, the **key derivation function**. 
+
+To sum up, the attacker may (depending on the names) be able to choose which record to attempt a brute-force attack on but using the same key for encryption and "low" argon2 parameters would make it much easier for them to get access to **all** your data.

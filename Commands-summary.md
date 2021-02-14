@@ -113,8 +113,8 @@ file
 
 ### gen
 ```
-gen [-c copy] [-l length] [-L levels] [-i include] [-e exclude] [-r repeat] [-q qr]
-    phrase [-c copy] [-l length] [-s separator] [-i include] [-e exclude] [list] [-q qr]
+gen [-c copy] [-l length] [-L levels] [-i include] [-e exclude] [-m mute] [-r repeat] [-q qr]
+    phrase [-c copy] [-l length] [-s separator] [-i include] [-e exclude] [-m mute] [list] [-q qr]
 ```
 
 ---

@@ -40,7 +40,7 @@ It must be absolute.
 
 ### Editor
 
-The command of the editor you would like to use. If none is set, Kure will look for it in the $EDITOR and $VISUAL environment variables, if still nothing is found, it will use vim by default.
+The command of the editor you would like to use. If the editor flag is empty and no editor is set in the configuration file, Kure will look for it in the `$EDITOR` and `$VISUAL` environment variables, if still nothing is found, it will try using vim by default.
 
 ---
 

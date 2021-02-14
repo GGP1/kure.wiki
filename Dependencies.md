@@ -17,5 +17,4 @@ Thanks to each one of the contributors of these packages for making Kure's devel
 | [github.com/spf13/viper](https://www.github.com/spf13/viper) | MIT License | Configuration management |
 | [go.etcd.io/bbolt](https://www.github.com/etcd-io/bbolt) | MIT License | Storing information (database) |
 | [golang.org/x/crypto](https://github.com/golang/crypto) | BSD 3-Clause License | Encryption as well as reading passwords from the terminal without echoing|
-| [golang.org/x/sys](https://github.com/golang/sys) | BSD 3-Clause License | Get access to the shm folder in unix systems when editing records |
 | [gopkg.in/yaml.v3](https://github.com/go-yaml/yaml/) | Apache-2.0 License | Encode and decode YAML values |

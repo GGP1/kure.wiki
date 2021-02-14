@@ -1,7 +1,3 @@
-## Dependencies
-
-Thanks to each one of the contributors of these packages for making Kure's development easier!
-
 |  Dependency | License | Used for |
 |-------------|---------|----------|
 | [github.com/AlecAivazis/survey/v2](https://www.github.com/AlecAivazis/survey) | MIT License | Building the interactive prompt |

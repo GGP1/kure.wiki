@@ -26,6 +26,7 @@ docker run -it gastonpalomeque/kure sh
 ```
 
 ### Compìle from source
+Requires Go to be [installed](https://golang.org/doc/install).
 ```
 git clone https://github.com/GGP1/kure
 cd kure

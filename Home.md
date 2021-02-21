@@ -12,3 +12,7 @@ This project aims to offer the best experience when operating with sensitive dat
 - **Easy to use:** Extremely intuitive and does not require advanced technical skills.
 - **Portable:** Both Kure and the database compile to binary files and they can be easily carried around in an external device.
 - **Multiple formats:** Entries, bank cards and files of any type.
+
+## Overview
+
+![OverviewGIF](https://user-images.githubusercontent.com/51374959/108614611-c62f8580-73da-11eb-91c3-df617814dd36.gif)

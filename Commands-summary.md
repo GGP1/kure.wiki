@@ -51,8 +51,9 @@ backup [http] [port] [path]
 ### card
 ```
 card
+  add <name>
   copy <name> [-c cvc] [-t timeout]
-  create <name>
+  edit <name> [-e editor] [-s stdin]
   ls <name> [-f filter] [-q qr] [-s show]
   rm <name> [-d dir]
 ```
@@ -86,7 +87,7 @@ copy <name> [-t timeout] [-u username]
 
 ### edit 
 ```
-edit <name> [-e editor]
+edit <name> [-e editor] [-s stdin]
 ```
 
 ---
@@ -103,6 +104,7 @@ export <manager-name> [-p path]
 file
   add <name> [-i ignore] [-n note] [-p path] [-s semaphore]
   cat <name> [-c copy]
+  edit <name> [-e editor]
   ls <name> [-f filter]
   mv <old-name> <new-name>
   rm <name> [-d dir]

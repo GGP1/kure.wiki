@@ -1,5 +1,4 @@
 - Kure cannot provide complete protection against a compromised operating system with malware, keyloggers or viruses.
 - There isn't any backdoor or key that can open your database. There is no way of recovering your data if you forget your master password.
 - Sharing keys is not implemented as there is no connection with the internet.
-- Records are written in plaintext to a temporary file when they are edited, although their names are random and they are erased after the first save (which might be seconds after it was created) this is definitely something that has to improved.
 - **Windows**: Cygwin/mintty/git-bash aren't supported because they are unable to reach down to the OS API.

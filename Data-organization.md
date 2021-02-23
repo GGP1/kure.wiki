@@ -1,5 +1,3 @@
-## Data organization
-
 Information isn't really stored inside file folders like we are used to, every record resides at the "root" level but with a path-like key that indicates with which other records it's grouped.
 
 As you may have noticed, the database file isn't encrypted but each one of the records is (with a unique [password](Authentication)).

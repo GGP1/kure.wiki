@@ -2,9 +2,11 @@ Detailed information and examples about each command under [docs/commands](https
 
 For a list of the commands and its flags see the [summary](Summary).
 
+<br>
 <div align="center">
-    <img align="middle" src="https://user-images.githubusercontent.com/51374959/108793347-16851f80-7562-11eb-8a2d-dd9ca0ae9084.png" height=700 width=700 />
+    <img align="middle" src="https://user-images.githubusercontent.com/51374959/108793567-90b5a400-7562-11eb-87d2-366eccbc86eb.png" height=700 width=700 />
 </div>
+<br>
 
 ## Demos
 

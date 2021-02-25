@@ -15,4 +15,4 @@ This project aims to offer the most secure and private way of operating with sen
 
 ## Overview
 
-![OverviewGIF](https://user-images.githubusercontent.com/51374959/109048663-1bf37e80-76b6-11eb-89d4-56ce6f37b013.gif)
+![Overview](https://user-images.githubusercontent.com/51374959/109099553-0efc7c80-7702-11eb-8bab-ad51c004446f.gif)

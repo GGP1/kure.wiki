@@ -20,7 +20,7 @@ scoop install https://raw.githubusercontent.com/GGP1/scoop-bucket/master/bucket/
 ```
 
 ### Docker
-> The image doesn't have an X server installed and hence, clipboard utilities are not available. Apart from that, everything works as expected.
+> Use `-v <volume-name>:/root/.kure` to persist the data on the host machine.
 ```
 docker run -it gastonpalomeque/kure sh
 ```

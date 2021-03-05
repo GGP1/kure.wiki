@@ -10,7 +10,7 @@
 | [github.com/pkg/errors](https://www.github.com/pkg/errors) | BSD-2-Clause License | Error handling |
 | [github.com/spf13/cobra](https://www.github.com/spf13/cobra) | Apache-2.0 License | Building CLI commands |
 | [github.com/spf13/pflag](https://www.github.com/spf13/pflag) | BSD-3-Clause License | Flag parsing |
-| [github.com/spf13/viper](https://www.github.com/spf13/viper) | MIT License | Configuration management |
+| [github.com/spf13/cast](https://www.github.com/spf13/cast) | MIT License | Type casting |
 | [go.etcd.io/bbolt](https://www.github.com/etcd-io/bbolt) | MIT License | Storing information (database) |
 | [golang.org/x/crypto](https://github.com/golang/crypto) | BSD 3-Clause License | Encryption as well as reading passwords from the terminal without echoing|
 | [gopkg.in/yaml.v3](https://github.com/go-yaml/yaml/) | Apache-2.0 License | Encode and decode YAML values |

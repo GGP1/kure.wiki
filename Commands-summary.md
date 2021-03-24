@@ -22,146 +22,146 @@ For further information about each each command, its flags and examples please v
 
 ### 2fa
 ```
-2fa <name> [-c copy] [-t timeout] 
-    add <name> [-d digits] 
-    rm <name> 
+2fa <name> [-c copy] [-i info] [-t timeout]
+    add <name> [-d digits] [-u url]
+    rm <name>
 ```
 
 ---
 
 ### add
 ```
-add <name> [-c custom] [-e exclude] [-i include] [-l length] [-L levels] [-r repeat] 
-    phrase <name> [-e exclude] [-i include] [-l length] [-L list] [-s separator] 
+add <name> [-c custom] [-e exclude] [-i include] [-l length] [-L levels] [-r repeat]
+    phrase <name> [-e exclude] [-i include] [-l length] [-L list] [-s separator]
 ```
 
 ---
 
 ### backup
 ```
-backup [http] [path] [port] 
+backup [http] [path] [port]
 ```
 
 ---
 
 ### card
 ```
-card 
-    add <name> 
-    copy <name> [-c cvc] [-t timeout] 
-    edit <name> [-i it] 
-    ls <name> [-f filter] [-q qr] [-s show] 
-    rm <name> [-d dir] 
+card
+    add <name>
+    copy <name> [-c cvc] [-t timeout]
+    edit <name> [-i it]
+    ls <name> [-f filter] [-q qr] [-s show]
+    rm <name> [-d dir]
 ```
 
 ---
 
 ### clear
 ```
-clear [-c clipboard] [-t terminal] 
+clear [-c clipboard] [-t terminal]
 ```
 
 ---
 
 ### config
 ```
-config 
-    argon2 
-        test [-i iterations] [-m memory] [-t threads] 
-    create [-p path] 
-    edit 
+config
+    argon2
+        test [-i iterations] [-m memory] [-t threads]
+    create [-p path]
+    edit
 ```
 
 ---
 
 ### copy
 ```
-copy <name> [-t timeout] [-u username] 
+copy <name> [-t timeout] [-u username]
 ```
 
 ---
 
 ### edit
 ```
-edit <name> [-i it] 
+edit <name> [-i it]
 ```
 
 ---
 
 ### export
 ```
-export <manager-name> [-p path] 
+export <manager-name> [-p path]
 ```
 
 ---
 
 ### file
 ```
-file 
-    add <name> [-i ignore] [-n note] [-p path] [-s semaphore] 
-    cat <name> [-c copy] 
-    edit <name> [-e editor] 
-    ls <name> [-f filter] 
-    mv <src> <dst> 
-    rm <name> [-d dir] 
-    touch <name> [-o overwrite] [-p path] 
+file
+    add <name> [-i ignore] [-n note] [-p path] [-s semaphore]
+    cat <name> [-c copy]
+    edit <name> [-e editor]
+    ls <name> [-f filter]
+    mv <src> <dst>
+    rm <name> [-d dir]
+    touch <name> [-o overwrite] [-p path]
 ```
 
 ---
 
 ### gen
 ```
-gen [-c copy] [-e exclude] [-i include] [-l length] [-L levels] [-m mute] [-q qr] [-r repeat] 
-    phrase [-c copy] [-e exclude] [-i include] [-l length] [-L list] [-m mute] [-q qr] [-s separator] 
+gen [-c copy] [-e exclude] [-i include] [-l length] [-L levels] [-m mute] [-q qr] [-r repeat]
+    phrase [-c copy] [-e exclude] [-i include] [-l length] [-L list] [-m mute] [-q qr] [-s separator]
 ```
 
 ---
 
 ### import
 ```
-import <manager-name> [-e erase] [-p path] 
+import <manager-name> [-e erase] [-p path]
 ```
 
 ---
 
 ### it
 ```
-it <command|flags|name> 
+it <command|flags|name>
 ```
 
 ---
 
 ### ls
 ```
-ls <name> [-f filter] [-q qr] [-s show] 
+ls <name> [-f filter] [-q qr] [-s show]
 ```
 
 ---
 
 ### restore
 ```
-restore 
+restore
 ```
 
 ---
 
 ### rm
 ```
-rm <name> [-d dir] 
+rm <name> [-d dir]
 ```
 
 ---
 
 ### session
 ```
-session [-p prefix] [-t timeout] 
+session [-p prefix] [-t timeout]
 ```
 
 ---
 
 ### stats
 ```
-stats 
+stats
 ```
 
 ---

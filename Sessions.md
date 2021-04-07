@@ -1,42 +1,63 @@
-The `session` command is, essentially, a wrapper of the `root` command and all its subcommands, but it doesn't exit after executing them. This makes sessions great for executing multiple commands passing the master password only **once**, as explained in [memory security](Memory-security), this is completely secure.
+The `session` command is, essentially, a wrapper of the `root` command and all its subcommands, with the difference that it doesn't exit after executing them. This makes sessions great for executing multiple commands passing the master password only **once**, as explained in [memory security](Memory-security), this is completely secure.
 
-Here's a simplified implementation of [session.go](https://github.com/GGP1/kure/tree/master/cmd/session/session.go):
+Here's a simplified implementation of [session.go](/cmd/session/session.go):
 
 ```go
-func runSession(cmd *cobra.Command) error {
+func runSession(cmd *cobra.Command, r io.Reader, opts *sessionOptions) error {
           ...
 
-    scanner := bufio.NewScanner(os.Stdin)
-    go startSession(cmd, scanner)
+    go startSession(cmd, r, opts)
 
-    if timeout == 0 {
-      block := make(chan struct{})
-      <-block
-    }
+	if opts.timeout == 0 {
+		block := make(chan struct{})
+		<-block
+	}
 
-    <-time.After(timeout)
+	<-time.After(opts.timeout)
     return nil
 }
 
-func startSession(cmd *cobra.Command, scanner *bufio.Scanner) {
-  for {
-      scanner.Scan()
-      args := strings.Split(scanner.Text(), " ")
-    
-          ...
+func startSession(cmd *cobra.Command, r io.Reader, opts *sessionOptions) {
+	reader := bufio.NewReader(r)
+  	root := cmd.Root()
+	scripts := config.GetStringMapString("session.scripts")
+	start := time.Now()
 
-      r := cmd.Root()
-      r.SetArgs(args[:])
-      if err := r.Execute(); err != nil {
-        fmt.Fprintln(os.Stderr, err)
-      }
-  }
+	for {
+		fmt.Printf("%s ", opts.prefix)
+
+		text, _, err := reader.ReadLine()
+		if err != nil {
+			fmt.Fprintln(os.Stderr, "error:", err)
+			continue
+		}
+
+		args := strings.Split(string(text), " ")
+
+		script, ok := scripts[args[0]]
+		if ok {
+			script = fillScript(args[1:], script)
+			args = strings.Split(script, " ")
+		}
+
+		if err := execute(root, args, start, opts); err != nil {
+			fmt.Fprintln(os.Stderr, "error:", err)
+		}
+	}
 }
 ```
 
 To start a session use `kure session`.
 
 You can set a **timeout** using the [-t timeout] flag so it will **automatically close** the session once the time specified has passed. [Command documentation](https://github.com/GGP1/kure/tree/master/docs/commands/session.md).
+
+### Session commands
+
+- **block**: block execution (requires to be manually unlocked).
+- **exit|quit|Ctrl+C**: close the session.
+- **timeout**: show time left.
+- **pwd**: show current directory.
+- **sleep**: sleep for x time.
 
 ## Demo
 

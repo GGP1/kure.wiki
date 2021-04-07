@@ -8,42 +8,42 @@ func runSession(cmd *cobra.Command, r io.Reader, opts *sessionOptions) error {
 
     go startSession(cmd, r, opts)
 
-	if opts.timeout == 0 {
-		block := make(chan struct{})
-		<-block
-	}
+    if opts.timeout == 0 {
+	block := make(chan struct{})
+	<-block
+    }
 
-	<-time.After(opts.timeout)
+    <-time.After(opts.timeout)
     return nil
 }
 
 func startSession(cmd *cobra.Command, r io.Reader, opts *sessionOptions) {
-	reader := bufio.NewReader(r)
-  	root := cmd.Root()
-	scripts := config.GetStringMapString("session.scripts")
-	start := time.Now()
+    reader := bufio.NewReader(r)
+    root := cmd.Root()
+    scripts := config.GetStringMapString("session.scripts")
+    start := time.Now()
 
-	for {
-		fmt.Printf("%s ", opts.prefix)
+    for {
+	fmt.Printf("%s ", opts.prefix)
 
-		text, _, err := reader.ReadLine()
-		if err != nil {
-			fmt.Fprintln(os.Stderr, "error:", err)
-			continue
-		}
-
-		args := strings.Split(string(text), " ")
-
-		script, ok := scripts[args[0]]
-		if ok {
-			script = fillScript(args[1:], script)
-			args = strings.Split(script, " ")
-		}
-
-		if err := execute(root, args, start, opts); err != nil {
-			fmt.Fprintln(os.Stderr, "error:", err)
-		}
+	text, _, err := reader.ReadLine()
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "error:", err)
+		continue
 	}
+
+	args := strings.Split(string(text), " ")
+
+	script, ok := scripts[args[0]]
+	if ok {
+		script = fillScript(args[1:], script)
+		args = strings.Split(script, " ")
+	}
+
+	if err := execute(root, args, start, opts); err != nil {
+		fmt.Fprintln(os.Stderr, "error:", err)
+	}
+    }
 }
 ```
 
@@ -55,9 +55,9 @@ You can set a **timeout** using the [-t timeout] flag so it will **automatically
 
 - **block**: block execution (requires to be manually unlocked).
 - **exit|quit|Ctrl+C**: close the session.
-- **timeout**: show time left.
 - **pwd**: show current directory.
 - **sleep**: sleep for x time.
+- **timeout**: show time left.
 
 ## Demo
 

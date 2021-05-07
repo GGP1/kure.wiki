@@ -6,8 +6,9 @@
 | [github.com/awnumar/memguard](https://www.github.com/awnumar/memguard) | Apache-2.0 License | Store sensitive information in-memory securely |
 | [github.com/skip2/go-qrcode](https://www.github.com/skip2/go-qrcode) | MIT License | Build and display a QR code image on the terminal |
 | [github.com/golang/protobuf](https://www.github.com/golang/protobuf) | BSD-3-Clause License | Serializing and deserializing objects to store them |
-| [github.com/pelletier/go-toml](https://www.github.com/pelletier/go-toml) | MIT LICENSE | Encode and decode TOML values | 
+| [github.com/pelletier/go-toml](https://www.github.com/pelletier/go-toml) | MIT License | Encode and decode TOML values | 
 | [github.com/pkg/errors](https://www.github.com/pkg/errors) | BSD-2-Clause License | Error handling |
+| [github.com/schollz/progressbar/v3](github.com/schollz/progressbar/v3) | MIT License | Progress bar |
 | [github.com/spf13/cobra](https://www.github.com/spf13/cobra) | Apache-2.0 License | Building CLI commands |
 | [github.com/spf13/pflag](https://www.github.com/spf13/pflag) | BSD-3-Clause License | Flag parsing |
 | [github.com/spf13/cast](https://www.github.com/spf13/cast) | MIT License | Type casting |

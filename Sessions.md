@@ -3,47 +3,41 @@ The `session` command is, essentially, a wrapper of the `root` command and all i
 Here's a simplified implementation of [session.go](/cmd/session/session.go):
 
 ```go
-func runSession(cmd *cobra.Command, r io.Reader, opts *sessionOptions) error {
-          ...
+func runSession(cmd *cobra.Command, r io.Reader, opts *sessionOptions) {
+	timeout := &timeout{
+		t:     opts.timeout,
+		start: time.Now(),
+		timer: time.NewTimer(opts.timeout),
+	}
 
-    go startSession(cmd, r, opts)
+	go startSession(cmd, r, opts.prefix, timeout)
 
-    if opts.timeout == 0 {
-	block := make(chan struct{})
-	<-block
-    }
+	if timeout.t == 0 {
+		timeout.timer.Stop()
+	}
 
-    <-time.After(opts.timeout)
-    return nil
+	<-timeout.timer.C
 }
 
-func startSession(cmd *cobra.Command, r io.Reader, opts *sessionOptions) {
-    reader := bufio.NewReader(r)
-    root := cmd.Root()
-    scripts := config.GetStringMapString("session.scripts")
-    start := time.Now()
+func startSession(cmd *cobra.Command, r io.Reader, prefix string, timeout *timeout) {
+	reader := bufio.NewReader(r)
+  	root := cmd.Root()
 
-    for {
-	fmt.Printf("%s ", opts.prefix)
+	for {
+		fmt.Printf("%s ", prefix)
 
-	text, _, err := reader.ReadLine()
-	if err != nil {
-		fmt.Fprintln(os.Stderr, "error:", err)
-		continue
+		text, _, err := reader.ReadLine()
+		if err != nil {
+			fmt.Fprintln(os.Stderr, err)
+			continue
+		}
+
+		args := strings.Split(string(text), " ")
+
+		if err := execute(root, args, timeout); err != nil {
+			fmt.Fprintln(os.Stderr, err)
+		}
 	}
-
-	args := strings.Split(string(text), " ")
-
-	script, ok := scripts[args[0]]
-	if ok {
-		script = fillScript(args[1:], script)
-		args = strings.Split(script, " ")
-	}
-
-	if err := execute(root, args, start, opts); err != nil {
-		fmt.Fprintln(os.Stderr, "error:", err)
-	}
-    }
 }
 ```
 

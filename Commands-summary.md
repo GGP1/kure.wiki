@@ -1,4 +1,4 @@
-For further information about each each command, its flags and examples please visit the [commands folder](https://github.com/GGP1/kure/tree/master/docs/commands).
+For mote information about each command, its flags and examples please visit the [commands folder](https://github.com/GGP1/kure/tree/master/docs/commands).
 
 - [2fa](#2fa)
 - [add](#add)

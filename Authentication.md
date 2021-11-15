@@ -16,7 +16,7 @@ When encrypting a record, the salt used by Argon2 is randomly generated and appe
 
 ### Memory
 
-Amount of memory the algorithm is allowed to use.
+This parameter represents the amount of memory the algorithm is allowed to use.
 There is no "insecure" value for this parameter, though clearly the more memory the better.
 
 The Argon2id variant with 1 iteration and maximum available memory is recommended as a default setting for all environments. This setting is secure against side-channel attacks and maximizes adversarial costs on dedicated bruteforce hardware.
@@ -57,7 +57,6 @@ Key files are a [two-factor authentication](two-factor-authentication) method fo
 
 ### Useful commands
 
-- [kure config argon2 test](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/argon2/subcommands/test.md) to test argon2 performance on your machine.
-- [kure config argon2](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/argon2/argon2.md) to see the values under which the password encrypted the records.
-- [kure restore argon2](https://github.com/GGP1/kure/tree/master/docs/commands/restore/subcommands/argon2.md) to change the parameters used by argon2.
-- [kure restore password](https://github.com/GGP1/kure/tree/master/docs/commands/restore/subcommands/password.md) to change the password.
+- [kure config argon2 test](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/argon2/subcommands/test.md) - test argon2 performance on your machine.
+- [kure config argon2](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/argon2/argon2.md) - display the values of the parameters that are being used for the key derivation.
+- [kure restore](https://github.com/GGP1/kure/tree/master/docs/commands/restore/subcommands/argon2.md) - re-encrypt all the records with new credentials.

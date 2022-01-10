@@ -1,5 +1,3 @@
-## Memory security
-
 Kure encrypts and keeps the master key **in-memory** in a **protected buffer**. When the key is required for an operation, it's **decrypted** and sent into the key derivation function. Right after this, the protected buffer is **destroyed**.
 
 > The *"master key"* is the key that is made of the master password and, optionally, the key file.

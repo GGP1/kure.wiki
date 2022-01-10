@@ -6,6 +6,6 @@ As you may have noticed, the database file isn't encrypted but each one of the r
 
 Names are **case insensitive**, every name's Unicode letter is mapped to its lower case, meaning that "Sample" and "saMple" both will be interpreted as "sample". Spaces within folders and objects names are **allowed**, however, some commands and flags will require the string to be enclosed by double quotes.
 
-Here is a graph to help grasp the data flow:
+Here is a graph to help grasp how data is structured:
 
 ![Data organization](https://user-images.githubusercontent.com/51374959/106297521-8e954980-6231-11eb-862f-0bdb54505090.png)

@@ -10,18 +10,24 @@ The first time a user accesses the database, a 256-bit random key is encrypted a
 
 ## Argon2
 
-Kure uses the [Argon2](https://github.com/P-H-C/phc-winner-argon2/blob/master/argon2-specs.pdf) (winner of the Password Hashing Competition in 2015) with the **id** version as the **key derivation function**, it uses a **32 byte salt** along with the master password and three parameters: [*memory*](#memory), [*iterations*](#iterations) and [*threads*](#threads). The final key is **256-bit** long.
+Kure uses the [Argon2](https://github.com/P-H-C/phc-winner-argon2/blob/master/argon2-specs.pdf) (winner of the Password Hashing Competition in 2015) with the **id** version as the **key derivation function**. It uses a **32 byte salt** along with the master password and three parameters: [*memory*](#memory), [*iterations*](#iterations) and [*threads*](#threads). The final key is **256-bit** long.
 
 When encrypting a record, the salt used by Argon2 is randomly generated and appended to the ciphertext, everytime the record is decrypted, the salt is extracted from the end of the ciphertext and used to derive the key. Every record is encrypted using a **unique** password, protecting the user against precomputation attacks, such as rainbow tables.
+
+Regarding the values used for the parameters, the [Argon2 Specs](https://github.com/P-H-C/phc-winner-argon2/blob/master/argon2-specs.pdf), specificy in section *9 Recommended Parameters* a series of steps to determine which values are suitable for practical use. 
+
+> Different Argon2 parameters can be tested on your computer by using the `kure config argon2 test` command.
+
+The Argon2id variant with 1 iteration and maximum available memory is recommended as a default setting for all environments. This setting is secure against side-channel attacks and maximizes adversarial costs on dedicated bruteforce hardware. 
+
+The OWASP fundation suggests using 19MiB of memory, 2 iterations and 1 thread.
 
 ### Memory
 
 This parameter represents the amount of memory the algorithm is allowed to use.
 There is no "insecure" value for this parameter, though clearly the more memory the better.
 
-The Argon2id variant with 1 iteration and maximum available memory is recommended as a default setting for all environments. This setting is secure against side-channel attacks and maximizes adversarial costs on dedicated bruteforce hardware.
-
-> If one of the devices that will handle the database has 1GB of memory or less, we recommend setting the memory value to the half of that device RAM availability. Otherwise, default values should be fine.
+> If one of the devices that will access the information has lower than 1GB of memory, we recommend setting the memory according to that device RAM availability. Otherwise, default values should be fine.
 
 The value is represented in kibibytes, 1 kibibyte = 1024 bytes.
 

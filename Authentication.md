@@ -20,8 +20,6 @@ Regarding the values used for the parameters, the [Argon2 Specs](https://github.
 
 The Argon2id variant with 1 iteration and maximum available memory is recommended as a default setting for all environments. This setting is secure against side-channel attacks and maximizes adversarial costs on dedicated bruteforce hardware. 
 
-The OWASP fundation suggests using 19MiB of memory, 2 iterations and 1 thread.
-
 ### Memory
 
 This parameter represents the amount of memory the algorithm is allowed to use.

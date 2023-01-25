@@ -29,7 +29,7 @@ There is no "insecure" value for this parameter, though clearly the more memory 
 
 The value is represented in kibibytes, 1 kibibyte = 1024 bytes.
 
-Default is 1048576 kibibytes (1024 MB).
+Default is 1048576 kibibytes (1 GiB).
 
 ### Iterations
 
@@ -44,7 +44,6 @@ Default is 1.
 Number of threads running in parallel.
 
 Default is the maximum number of logical CPUs usable.
-
 
 ## Key file
 
@@ -61,6 +60,6 @@ Key files are a [two-factor authentication](two-factor-authentication) method fo
 
 ### Useful commands
 
-- [kure config argon2 test](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/argon2/subcommands/test.md) - test argon2 performance on your machine.
 - [kure config argon2](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/argon2/argon2.md) - display the values of the parameters that are being used for the key derivation.
+- [kure config argon2 test](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/argon2/subcommands/test.md) - test argon2 performance on your machine.
 - [kure restore](https://github.com/GGP1/kure/tree/master/docs/commands/restore/subcommands/argon2.md) - re-encrypt all the records with new credentials.

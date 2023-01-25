@@ -22,8 +22,7 @@ The Argon2id variant with 1 iteration and maximum available memory is recommende
 
 ### Memory
 
-This parameter represents the amount of memory the algorithm is allowed to use.
-There is no "insecure" value for this parameter, though clearly the more memory the better.
+This parameter represents the amount of memory the algorithm is allowed to use, the more memory the better.
 
 > If one of the devices that will access the information has lower than 1GB of memory, we recommend setting the memory according to that device RAM availability. Otherwise, default values should be fine.
 
@@ -35,8 +34,6 @@ Default is 1048576 kibibytes (1 GiB).
 
 Number of passes over the memory.
 The running time depends linearly on this parameter.
-Again, there is no "insecure" value.
-
 Default is 1.
 
 ### Threads

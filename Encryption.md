@@ -12,12 +12,8 @@ AES entire data block is being processed in an identical way during all rounds, 
 
 In AES, all the transformations that are being used in the encryption process will have the inverse transformations that are being used in the decryption process. Each round of the decryption process in AES uses the inverse transformations InvSubBytes(), InvShiftRows() and InvMixColumns().
 
-#### Names aren't encrypted, why?
+#### Names obfuscation
 
-Although it might be considered a downside and especially if one of our main objectives is to make your information as private as possible, there is an explanation.
+Names are obfuscated using the bitwise XOR operation and the authentication key, which is encrypted and used to determine whether the password is correct by decrypting it at the start of every command.
 
-Encrypting record names would force Kure to use the **exact same key** to do it (it would be virtually impossible to get a match otherwise), making the key susceptible to **precomputation attacks**.
-
-Moreover, the decryption process would be slower, only for the users, preventing them to spend resources on what really matters, the **key derivation function**. 
-
-To sum up, the attacker may (depending on the names) be able to choose which record to attempt a brute-force attack on but using the same key for encryption and "low" argon2 parameters would make it much easier for them to get access to **all** your data.
+This way, we ensure that the record names are not in plaintext while being able to access them without using a compute-expensive operation.

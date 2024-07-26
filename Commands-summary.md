@@ -16,11 +16,13 @@ For more information about a command, its flags and examples please visit the [c
 - [ls](#ls)
 - [restore](#restore)
 - [rm](#rm)
+- [rotate](#rotate)
 - [session](#session)
 - [stats](#stats)
 
 
 ### 2fa
+
 ```
 2fa <name> [-c copy] [-i info] [-t timeout]
     add <name> [-d digits] [-u url]
@@ -30,6 +32,7 @@ For more information about a command, its flags and examples please visit the [c
 ---
 
 ### add
+
 ```
 add <name> [-c custom] [-e exclude] [-i include] [-l length] [-L levels] [-r repeat]
     phrase <name> [-e exclude] [-i include] [-l length] [-L list] [-s separator]
@@ -38,6 +41,7 @@ add <name> [-c custom] [-e exclude] [-i include] [-l length] [-L levels] [-r rep
 ---
 
 ### backup
+
 ```
 backup [http] [path] [port]
 ```
@@ -45,6 +49,7 @@ backup [http] [path] [port]
 ---
 
 ### card
+
 ```
 card
     add <name>
@@ -57,6 +62,7 @@ card
 ---
 
 ### clear
+
 ```
 clear [-c clipboard] [-H history] [-t terminal]
 ```
@@ -64,6 +70,7 @@ clear [-c clipboard] [-H history] [-t terminal]
 ---
 
 ### config
+
 ```
 config
     argon2
@@ -75,6 +82,7 @@ config
 ---
 
 ### copy
+
 ```
 copy <name> [-a all] [-t timeout] [-u username]
 ```
@@ -82,6 +90,7 @@ copy <name> [-a all] [-t timeout] [-u username]
 ---
 
 ### edit
+
 ```
 edit <name> [-i it]
 ```
@@ -89,6 +98,7 @@ edit <name> [-i it]
 ---
 
 ### export
+
 ```
 export <manager-name> [-p path]
 ```
@@ -96,6 +106,7 @@ export <manager-name> [-p path]
 ---
 
 ### file
+
 ```
 file
     add <name> [-i ignore] [-n note] [-p path] [-s semaphore]
@@ -110,6 +121,7 @@ file
 ---
 
 ### gen
+
 ```
 gen [-c copy] [-e exclude] [-i include] [-l length] [-L levels] [-m mute] [-q qr] [-r repeat]
     phrase [-c copy] [-e exclude] [-i include] [-l length] [-L list] [-m mute] [-q qr] [-s separator]
@@ -118,6 +130,7 @@ gen [-c copy] [-e exclude] [-i include] [-l length] [-L levels] [-m mute] [-q qr
 ---
 
 ### import
+
 ```
 import <manager-name> [-e erase] [-p path]
 ```
@@ -125,6 +138,7 @@ import <manager-name> [-e erase] [-p path]
 ---
 
 ### it
+
 ```
 it <command|flags|name>
 ```
@@ -132,6 +146,7 @@ it <command|flags|name>
 ---
 
 ### ls
+
 ```
 ls <name> [-f filter] [-q qr] [-s show]
 ```
@@ -139,6 +154,7 @@ ls <name> [-f filter] [-q qr] [-s show]
 ---
 
 ### restore
+
 ```
 restore
 ```
@@ -146,13 +162,23 @@ restore
 ---
 
 ### rm
+
 ```
 rm <name>
 ```
 
 ---
 
+### rotate
+
+```
+rotate <name> [-c copy] [custom] [-t timeout]
+```
+
+---
+
 ### session
+
 ```
 session [-p prefix] [-t timeout]
 ```
@@ -160,6 +186,7 @@ session [-p prefix] [-t timeout]
 ---
 
 ### stats
+
 ```
 stats
 ```

@@ -1,1 +1,1 @@
-Kure - Cross-platform CLI password manager with sessions.
+kure - Cross-platform command-line password manager with sessions.

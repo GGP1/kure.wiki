@@ -1,5 +1,6 @@
-Synchronizing the database between devices can be done in many ways, they may introduce new vulnerabilities, use them at your own risk:
+Synchronizing the database between devices is a manual task that is left out to the user. There are many alternatives to do it:
 
-1. remotely access a host with Kure installed via ssh.
-2. transfer the database file manually.
-3. use a file hosting service.
+1. self-host a file synchronization server.
+2. remotely access a host with kure installed via ssh.
+3. transfer the database file manually.
+4. use a file hosting service.

@@ -1,13 +1,34 @@
-By default Kure will read the file at `$HOME/.kure/kure.yaml` or the one specified in the `KURE_CONFIG` environment variable in case it is set. To change the file used, simply change the environment variable.
+By default, kure reads the file at `$HOME/.kure/kure.yaml` or the one specified in the `KURE_CONFIG` environment variable. To use a different file, simply change the environment variable.
 
-Paths inside it **MUST** be **absolute**.
-
-*Formats supported*: JSON, TOML, YAML. [Samples](https://github.com/GGP1/kure/tree/master/docs/configuration/samples).
+*Supported formats*: JSON, TOML, YAML.
 
 #### Helpful commands
 1.  [`kure config`](https://github.com/GGP1/kure/tree/master/docs/commands/config/config.md) -> Read current file
 1.  [`kure config create`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/create.md) -> Create a new file
 1.  [`kure config edit`](https://github.com/GGP1/kure/tree/master/docs/commands/config/subcommands/edit.md) -> Edit current file
+
+### Sample
+
+Here is a sample configuration in YAML. For a sample on every format supported, visit [docs/samples](https://github.com/GGP1/kure/tree/master/docs/configuration/samples).
+
+> Paths must be absolute.
+
+```yaml
+clipboard:
+  timeout: "5s"
+database:
+  path: "/home/user/kure.db"
+editor: "vim"
+keyfile:
+  path: "/home/user/sample.key"
+session:
+  prefix: "kure:~$"
+  scripts: 
+    login: copy $1 -u -t 4s && copy $1 -t 4s && 2fa $1 -c -t 5s
+    create: add $1 -l 25 && 2fa add $1
+    show: ls $1 -s && 2fa $2
+  timeout: "10m"
+```
 
 ### Keys
 
@@ -66,4 +87,4 @@ Scripts can be used to run a sequence of commands inside sessions. Each one of t
 #### Timeout
 
 Time until the session is closed.
-Set to "0s" or leave blank for no timeout.ç
+Set to "0s" or leave blank for no timeout.

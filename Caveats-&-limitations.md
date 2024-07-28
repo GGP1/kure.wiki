@@ -1,3 +1,3 @@
 - kure cannot provide complete protection against a compromised operating system with malware, keyloggers or viruses.
-- There isn't any backdoor or key that can open your database. There is no way of recovering your data if you forget your master password.
+- There isn't any backdoor or key that can open your database. There is no way of recovering your data if you lose your master password or key file (if used).
 - (**Windows-only**) Cygwin/mintty/git-bash terminals aren't supported because they are unable to reach down to the OS API.

@@ -17,6 +17,7 @@
 - [Secret generation](Secret-generation)
 - [Sessions](Sessions)
 - [Interactive prompt](Interactive-prompt)
+- [Restoration](Restoration)
 - [Caveats & limitations](Caveats-&-limitations)
 - [Dependencies](Dependencies)
 - [Feedback & contributing](Feedback-&-contributing)

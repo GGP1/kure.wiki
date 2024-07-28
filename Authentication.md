@@ -48,7 +48,9 @@ Default is the maximum number of logical CPUs usable.
 
 ## Key file
 
-Key files are a [two-factor authentication](two-factor-authentication) method for the database, where the user is required not only to provide the correct password but also the path to the key file, which contains a **key** that is **combined with the password** to encrypt the records. Using a key file is **optional** as well as specifying the path to it in the configuration file (if it isn't specified, it will be requested every time you try to access the database).
+Key files are a [two-factor authentication](two-factor-authentication) method for the database, where the user is required not only to provide the correct password but also the path to the key file, which contains a **key** that is **combined with the password** to encrypt the records.
+
+Using a key file is **optional** as well as specifying the path to it in the configuration file (if it isn't specified, it will be requested every time you try to access the database).
 
 > The key file should be as safe as possible and with a limited access. Preferably stored in an external device.
 

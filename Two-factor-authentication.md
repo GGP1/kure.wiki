@@ -8,6 +8,8 @@ Two-factor authentication adds an extra layer of security to your accounts. In c
 
 ### Key files
 
-Key files are a two-factor authentication method for the database, where the user is required not only to provide the correct password but also the path to the key file, which contains a key that is combined with the password to encrypt the records. Using a key file is optional as well as specifying the path to it in the configuration file (if it isn't specified, it will be requested every time you try to access the database).
+Key files are a form of local [two-factor authentication](#two-factor-authentication) method. The user is required to provide not only the correct password but also the path to the key file, which contains a **key** that is **combined with the password** to encrypt the records. 
 
-> The key file should be as safe as possible and with a limited access.
+Using a key file is **optional**, as well as specifying the path to it in the configuration file (if it isn't, it will be requested every time you try to access the database).
+
+> It's safe to store the path to the key file in the configuration file only if it has limited access or is stored in an external device that must be plugged to log in.

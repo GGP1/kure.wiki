@@ -1,4 +1,4 @@
-Detailed information and examples about each command can be viewed at [docs/commands](https://github.com/GGP1/kure/tree/master/docs/commands).
+Detailed information and examples about each command can be viewed at [docs/commands](https://github.com/GGP1/kure/tree/master/docs/commands) or executing `kure <command> --help`.
 
 For a list of the commands and its flags see the [summary](Summary).
 

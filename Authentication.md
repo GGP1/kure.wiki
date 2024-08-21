@@ -4,7 +4,9 @@
 
 The user can opt to use a [key file](#key-file) or not, in case it's used, it will be appended to the master password before the [argon2id](#argon2) key derivation function.
 
-The first time a user accesses the database, a 256-bit random key is encrypted and stored in the database. Every login after the registration, kure will take the user credentials and try to decrypt the key, if the decryption is successful the user gets access. This key is known as the **authentication key** and it **isn't used to encrypt records** but for validating login attempts only.
+The first time a user accesses the database, a 256-bit random key is encrypted and stored in the database. Every login after the registration, kure will take the user credentials and try to decrypt the key, if the decryption is successful, the user gets access.
+
+This key is known as the **authentication key** and is used to encrypt names and validate login attempts, but not to encrypt records.
 
 > Remember: the stronger your master password, the harder it will be for the attacker to get access to your information.
 

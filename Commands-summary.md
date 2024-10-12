@@ -26,7 +26,7 @@ For more information about a command, its flags and examples please visit the [c
 ```
 2fa <name> [-c copy] [-i info] [-t timeout]
     add <name> [-d digits] [-u url]
-    rm <name>
+    rm <names>
 ```
 
 ---
@@ -56,7 +56,7 @@ card
     copy <name> [-c cvc] [-t timeout]
     edit <name> [-i it]
     ls <name> [-f filter] [-q qr] [-s show]
-    rm <name>
+    rm <names>
 ```
 
 ---
@@ -114,7 +114,7 @@ file
     edit <name> [-e editor] [-l log]
     ls <name> [-f filter]
     mv <src> <dst>
-    rm <name>
+    rm <names>
     touch <name> [-o overwrite] [-p path]
 ```
 
@@ -164,7 +164,7 @@ restore
 ### rm
 
 ```
-rm <name>
+rm <names>
 ```
 
 ---
